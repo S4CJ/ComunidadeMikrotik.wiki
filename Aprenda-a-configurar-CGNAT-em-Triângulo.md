@@ -1,4 +1,6 @@
-Configuração de CGNAT no RouterOS da MikroTik
+![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7iloFcv599s2Xspd3I7OiPZHHkGwNwml5MHxA8d3iYJbhGSwfcDlSyut1VSVCDmaRnvGA7uLumQsYG8f0i71p8M9hEvpyJ4CExXRlO09kHfLi6Cc3lrWXH5SevSdgPzFeZcLBTxmtH5BBFSdE3YRvA37O4ZFXz42TO7kfi-VY_ZvW0mZx8Ne3ICL7pLU/s320/Captura%20de%20tela%20de%202024-12-10%2008-08-44.png)
+
+**Configuração de CGNAT no RouterOS da MikroTik**
 
 Você sabe configurar um CGNAT (Carrier Grade Network Address Translation) no RouterOS da MikroTik?
 
